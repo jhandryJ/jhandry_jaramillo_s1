@@ -14,10 +14,6 @@ Este proyecto es una aplicación móvil desarrollada en Flutter que muestra un p
 - [x] Redirección directa a WhatsApp.
 - [x] FloatingActionButton con SnackBar informativo.
 
-## Captura de Pantalla
-![App Running](screenshot.png)
-*(Nota: Reemplaza 'screenshot.png' con una captura real de tu aplicación corriendo en el emulador o dispositivo)*
-
 ## Cómo ejecutar la aplicación
 Asegúrate de tener Flutter instalado y un dispositivo/emulador conectado, luego ejecuta:
 
